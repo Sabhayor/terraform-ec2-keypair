@@ -12,7 +12,7 @@ testing an EC2 instance on AWS using **Terraform**.
 Open your terminal and create a new directory for your Terraform
 project:
 
-``` bash
+```
 mkdir terraform-ec2-keypair
 cd terraform-ec2-keypair
 ```
